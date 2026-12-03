@@ -7,7 +7,7 @@ int main(){
 
           // age space print karte chaichi 
 
-            for(int a=1; a<=(n-i); a++){
+            for(int a=1; a<=(n-i+1); a++){
                 cout<<"  ";
             }
 

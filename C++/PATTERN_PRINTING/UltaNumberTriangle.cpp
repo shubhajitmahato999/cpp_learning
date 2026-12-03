@@ -15,8 +15,8 @@ int main(){
 
           //  eibar number printing 
 
-            for(int a=1; a<=i; a++){
-                cout<<a<<" ";
+            for(int j=1; j<=i; j++){
+                cout<<j<<" ";
             }
 
          cout<<endl;
